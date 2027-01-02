@@ -41,8 +41,8 @@
     "eslint-plugin-import": "^2.32.0",
     "jest": "^29.7.0",
     "jest-junit": "^17",
-    "projen": "^0.105.19",
-    "ts-jest": "^29.4.15",
+    "projen": "^0.105.52",
+    "ts-jest": "^29.4.16",
     "typescript": "^5.9.3"
   },
   "dependencies": {
